@@ -1,6 +1,6 @@
 Welcome to the buzzle wiki!
 ===========================
 Development Page
-*[User Stories](todo)
+*[User Stories](https://github.com/chingizbaitikov/buzzle/wiki/User-Stories)
 *[Story Boards](todo)
 
